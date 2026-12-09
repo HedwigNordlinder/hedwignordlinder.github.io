@@ -9,7 +9,7 @@ A minimalist, responsive academic homepage, hosted with GitHub Pages at
 - Edit the biography, research interests, education, and contact information
   directly in `index.html`.
 - Replace `cv.pdf` to update the CV linked in the top navigation.
-- Replace `photo.png` to change the photograph; update the image dimensions,
+- Replace `heds.jpg` to change the photograph; update the image dimensions,
   alternative text, and caption in `index.html` if needed.
 - Copy a `<li>...</li>` block under **Published / accepted** or **Preprints** for
   additional papers. Link titles to a DOI or preprint page, for example:
